@@ -1,8 +1,8 @@
 Host,Status,Latency,Timestamp
-8.8.8.8,UP,3 ms,14-12-2026   05:43:05 AM
-1.1.1.1,UP,1 ms,14-12-2026   05:43:05 AM
-www.google.com,UP,5 ms,14-12-2026   05:43:05 AM
-www.github.com,UP,7 ms,14-12-2026   05:43:05 AM
-192.168.1.1,DOWN,N/A,14-12-2026   05:43:05 AM
-192.168.2.4,DOWN,N/A,14-12-2026   05:43:05 AM
-www.leetcode.com,UP,2 ms,14-12-2026   05:43:05 AM
+8.8.8.8,UP,17 ms,15-12-2026   11:15:04 AM
+1.1.1.1,UP,6 ms,15-12-2026   11:15:04 AM
+www.google.com,UP,18 ms,15-12-2026   11:15:04 AM
+www.github.com,UP,33 ms,15-12-2026   11:15:04 AM
+192.168.1.1,DOWN,N/A,15-12-2026   11:15:04 AM
+192.168.2.4,DOWN,N/A,15-12-2026   11:15:04 AM
+www.leetcode.com,UP,11 ms,15-12-2026   11:15:04 AM
